@@ -35,7 +35,7 @@ Sales grew 52% over four years, but total profit margin is only 12.5%. Which pro
 
 | Total Sales | Total Profit | Profit Margin | Orders |
 |---|---|---|---|
-| 22,96,919 | 2,86,409 | 12.5% | about 5,000 |
+| 22,96,919 | 2,86,409 | 12.5% | about 5,009 |
 
 ## Key Findings
 
